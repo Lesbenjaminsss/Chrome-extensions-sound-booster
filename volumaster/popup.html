@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+  <title>Volume Master</title>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Volume Master</h1>
+      <span id="tab-title" class="tab-title">Sekme yok</span>
+    </div>
+
+    <div class="volume-section">
+      <div class="volume-label">
+        <span>Ses Seviyesi</span>
+        <span id="volume-percent" class="volume-percent">100%</span>
+      </div>
+      <input type="range" id="volume-slider" class="volume-slider" min="0" max="600" value="100">
+      <div class="volume-marks">
+        <span>0%</span>
+        <span>300%</span>
+        <span>600%</span>
+      </div>
+    </div>
+
+    <div class="presets">
+      <button id="preset-default" class="preset-btn active" data-boost="1">Normal</button>
+      <button id="preset-voice" class="preset-btn" data-boost="voice">Ses Güçlendirme</button>
+      <button id="preset-bass" class="preset-btn" data-boost="bass">Bas Güçlendirme</button>
+    </div>
+
+    <div class="tab-list" id="tab-list">
+      <div class="tab-list-header">Ses Çalan Sekmeler</div>
+      <div id="audio-tabs"></div>
+    </div>
+
+    <div class="footer">
+      <button id="reset-btn" class="reset-btn">Sıfırla</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
