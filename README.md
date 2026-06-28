@@ -1,0 +1,1 @@
+# Chrome-extensions-sound-booster
